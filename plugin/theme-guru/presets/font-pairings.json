@@ -1,0 +1,12 @@
+[
+	{ "id": "modern", "name": "Modern", "description": "Clean and easy to read. Works for almost anything.", "heading": "inter", "body": "inter" },
+	{ "id": "classic", "name": "Classic", "description": "Elegant serif headings with a friendly body text.", "heading": "playfair-display", "body": "source-sans-3" },
+	{ "id": "friendly", "name": "Friendly", "description": "Soft, rounded and welcoming.", "heading": "nunito", "body": "nunito" },
+	{ "id": "editorial", "name": "Editorial", "description": "Feels like a magazine. Great for blogs and stories.", "heading": "fraunces", "body": "lora" },
+	{ "id": "elegant", "name": "Elegant", "description": "Refined and luxurious. Ideal for weddings, fashion, beauty.", "heading": "cormorant-garamond", "body": "montserrat" },
+	{ "id": "tech", "name": "Tech", "description": "Sharp and modern. Suits startups and apps.", "heading": "space-grotesk", "body": "inter" },
+	{ "id": "minimal", "name": "Minimal", "description": "Light and airy with lots of breathing room.", "heading": "manrope", "body": "manrope" },
+	{ "id": "bold", "name": "Bold", "description": "Confident headings that grab attention.", "heading": "outfit", "body": "dm-sans" },
+	{ "id": "trustworthy", "name": "Trustworthy", "description": "Traditional and dependable. Good for law, finance, health.", "heading": "merriweather", "body": "open-sans" },
+	{ "id": "system", "name": "Super fast", "description": "Uses the fonts already on your visitor's device. Loads instantly.", "heading": "system", "body": "system" }
+]

@@ -1,0 +1,117 @@
+{
+	"id": "restaurant",
+	"order": 4,
+	"name": "Restaurant & caf\u00e9",
+	"description": "Menus, opening hours and bookings for food and drink.",
+	"settings": {
+		"palette": "sunset",
+		"colors": {
+			"background": "#fffaf5",
+			"foreground": "#2b1d16",
+			"primary": "#c2410c",
+			"accent": "#db2777"
+		},
+		"fonts": {
+			"pairing": "elegant",
+			"size": "medium"
+		},
+		"layout": {
+			"roundness": "round",
+			"spacing": "comfortable",
+			"buttons": "pill"
+		},
+		"header": {
+			"variant": "centered",
+			"button_label": "Book a table",
+			"button_url": "/contact/"
+		},
+		"footer": {
+			"variant": "columns"
+		}
+	},
+	"pages": [
+		{
+			"slug": "home",
+			"title": "Home",
+			"template": "page-landing",
+			"front": true,
+			"sections": [
+				{
+					"pattern": "guru-base/hero-centered",
+					"replace": {
+						"A headline that says what you do": "Fresh, seasonal food made with love",
+						"Get in touch": "Book a table",
+						"Learn more": "See the menu",
+						"/about/": "/menu/"
+					}
+				},
+				{
+					"pattern": "guru-base/about-split",
+					"replace": {
+						"Meet the team": "See the menu",
+						"/about/": "/menu/"
+					}
+				},
+				{
+					"pattern": "guru-base/menu-list",
+					"replace": {
+						"Our menu": "Tonight's favourites"
+					}
+				},
+				{
+					"pattern": "guru-base/testimonials",
+					"replace": {
+						"What our customers say": "What our guests say"
+					}
+				},
+				{
+					"pattern": "guru-base/cta-band",
+					"replace": {
+						"Ready when you are": "Join us for dinner",
+						"Contact us": "Book a table"
+					}
+				}
+			]
+		},
+		{
+			"slug": "menu",
+			"title": "Menu",
+			"sections": [
+				{
+					"pattern": "guru-base/menu-list"
+				}
+			]
+		},
+		{
+			"slug": "gallery",
+			"title": "Gallery",
+			"template": "page-landing",
+			"sections": [
+				{
+					"pattern": "guru-base/gallery",
+					"replace": {
+						"Gallery": "Inside our kitchen"
+					}
+				}
+			]
+		},
+		{
+			"slug": "contact",
+			"title": "Contact",
+			"template": "page-landing",
+			"sections": [
+				{
+					"pattern": "guru-base/contact",
+					"replace": {
+						"Get in touch": "Visit us"
+					}
+				}
+			]
+		}
+	],
+	"menu": [
+		"menu",
+		"gallery",
+		"contact"
+	]
+}

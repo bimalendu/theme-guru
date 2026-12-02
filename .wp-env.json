@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/wp-env.json",
+	"core": "https://wordpress.org/wordpress-7.0.9.zip",
+	"phpVersion": "8.2",
+	"plugins": [ "../license-guru", "./plugin/theme-guru" ],
+	"themes": [ "./theme/guru-base" ],
+	"config": {
+		"WP_DEBUG": true,
+		"SCRIPT_DEBUG": false
+	},
+	"env": {
+		"tests": {
+			"config": { "WP_DEBUG": true }
+		}
+	}
+}

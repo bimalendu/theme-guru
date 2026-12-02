@@ -1,0 +1,11 @@
+node_modules/
+vendor/
+plugin/theme-guru/vendor/
+plugin/theme-guru/build/
+dist/
+test-results/
+playwright-report/
+artifacts/
+.wp-env.override.json
+.DS_Store
+*.log

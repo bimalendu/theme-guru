@@ -1,0 +1,61 @@
+{
+	"id": "blog",
+	"order": 2,
+	"name": "Blog",
+	"description": "A clean, readable home for your writing.",
+	"settings": {
+		"palette": "espresso",
+		"colors": {
+			"background": "#f7f3ee",
+			"foreground": "#2a211b",
+			"primary": "#6f4e37",
+			"accent": "#b45309"
+		},
+		"fonts": {
+			"pairing": "editorial",
+			"size": "large"
+		},
+		"layout": {
+			"content_width": 680,
+			"roundness": "soft",
+			"spacing": "airy",
+			"buttons": "outline"
+		},
+		"header": {
+			"variant": "centered"
+		},
+		"footer": {
+			"variant": "simple"
+		}
+	},
+	"pages": [
+		{
+			"slug": "about",
+			"title": "About",
+			"sections": [
+				{
+					"pattern": "guru-base/about-split",
+					"replace": {
+						"Our story": "About me",
+						"Meet the team": "Say hello",
+						"/about/": "/contact/"
+					}
+				}
+			]
+		},
+		{
+			"slug": "contact",
+			"title": "Contact",
+			"template": "page-landing",
+			"sections": [
+				{
+					"pattern": "guru-base/contact"
+				}
+			]
+		}
+	],
+	"menu": [
+		"about",
+		"contact"
+	]
+}

@@ -1,0 +1,14 @@
+[
+	{ "id": "ocean", "name": "Ocean", "colors": { "background": "#ffffff", "foreground": "#0f172a", "primary": "#1d4ed8", "accent": "#0ea5e9" } },
+	{ "id": "forest", "name": "Forest", "colors": { "background": "#fbfaf5", "foreground": "#1c2a1e", "primary": "#2f6b3a", "accent": "#c08b2c" } },
+	{ "id": "sunset", "name": "Sunset", "colors": { "background": "#fffaf5", "foreground": "#2b1d16", "primary": "#c2410c", "accent": "#db2777" } },
+	{ "id": "berry", "name": "Berry", "colors": { "background": "#fdf8fb", "foreground": "#2a1426", "primary": "#9d174d", "accent": "#7c3aed" } },
+	{ "id": "slate", "name": "Slate", "colors": { "background": "#f8fafc", "foreground": "#111827", "primary": "#334155", "accent": "#0d9488" } },
+	{ "id": "midnight", "name": "Midnight (dark)", "colors": { "background": "#0b1120", "foreground": "#e5e7eb", "primary": "#60a5fa", "accent": "#f472b6" } },
+	{ "id": "espresso", "name": "Espresso", "colors": { "background": "#f7f3ee", "foreground": "#2a211b", "primary": "#6f4e37", "accent": "#b45309" } },
+	{ "id": "mint", "name": "Mint", "colors": { "background": "#f6fdfa", "foreground": "#0f2922", "primary": "#047857", "accent": "#0891b2" } },
+	{ "id": "royal", "name": "Royal", "colors": { "background": "#ffffff", "foreground": "#1e1b4b", "primary": "#4338ca", "accent": "#ca8a04" } },
+	{ "id": "coral", "name": "Coral", "colors": { "background": "#fff7f5", "foreground": "#3b1f1a", "primary": "#be123c", "accent": "#ea580c" } },
+	{ "id": "monochrome", "name": "Monochrome", "colors": { "background": "#ffffff", "foreground": "#111111", "primary": "#111111", "accent": "#6b7280" } },
+	{ "id": "charcoal", "name": "Charcoal (dark)", "colors": { "background": "#18181b", "foreground": "#f4f4f5", "primary": "#facc15", "accent": "#34d399" } }
+]

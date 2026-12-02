@@ -1,0 +1,107 @@
+{
+	"id": "portfolio",
+	"order": 3,
+	"name": "Portfolio",
+	"description": "Show off your creative work: design, photography, art.",
+	"settings": {
+		"palette": "monochrome",
+		"colors": {
+			"background": "#ffffff",
+			"foreground": "#111111",
+			"primary": "#111111",
+			"accent": "#6b7280"
+		},
+		"fonts": {
+			"pairing": "tech",
+			"size": "medium"
+		},
+		"layout": {
+			"wide_width": 1320,
+			"roundness": "sharp",
+			"spacing": "airy",
+			"buttons": "filled"
+		},
+		"header": {
+			"variant": "minimal"
+		},
+		"footer": {
+			"variant": "simple"
+		}
+	},
+	"pages": [
+		{
+			"slug": "home",
+			"title": "Home",
+			"template": "page-landing",
+			"front": true,
+			"sections": [
+				{
+					"pattern": "guru-base/hero-centered",
+					"replace": {
+						"A headline that says what you do": "Designer and photographer creating thoughtful work",
+						"Get in touch": "Hire me",
+						"Learn more": "About me"
+					}
+				},
+				{
+					"pattern": "guru-base/portfolio-grid"
+				},
+				{
+					"pattern": "guru-base/testimonials",
+					"replace": {
+						"What our customers say": "Kind words from clients"
+					}
+				},
+				{
+					"pattern": "guru-base/cta-band",
+					"replace": {
+						"Ready when you are": "Have a project in mind?",
+						"Contact us": "Let us talk"
+					}
+				}
+			]
+		},
+		{
+			"slug": "work",
+			"title": "Work",
+			"template": "page-landing",
+			"sections": [
+				{
+					"pattern": "guru-base/portfolio-grid"
+				},
+				{
+					"pattern": "guru-base/gallery"
+				}
+			]
+		},
+		{
+			"slug": "about",
+			"title": "About",
+			"sections": [
+				{
+					"pattern": "guru-base/about-split",
+					"replace": {
+						"Our story": "About me",
+						"Meet the team": "Get in touch",
+						"/about/": "/contact/"
+					}
+				}
+			]
+		},
+		{
+			"slug": "contact",
+			"title": "Contact",
+			"template": "page-landing",
+			"sections": [
+				{
+					"pattern": "guru-base/contact"
+				}
+			]
+		}
+	],
+	"menu": [
+		"work",
+		"about",
+		"contact"
+	]
+}

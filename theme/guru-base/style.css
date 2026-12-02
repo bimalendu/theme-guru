@@ -1,0 +1,100 @@
+/*
+Theme Name: Guru Base
+Theme URI: https://example.com/theme-guru
+Author: Theme Guru
+Description: A friendly, flexible block theme designed to be styled with the Theme Guru plugin. Pick colours, fonts, header and footer layouts without touching code. Works on its own too.
+Requires at least: 7.0
+Tested up to: 7.1
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: guru-base
+Tags: full-site-editing, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, editor-style, featured-images, one-column, wide-blocks, style-variations, translation-ready, blog, portfolio, e-commerce
+*/
+
+/* Small refinements theme.json cannot express. Keep this file tiny. */
+
+a {
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.18em;
+}
+
+a:hover {
+	text-decoration-thickness: 2px;
+}
+
+:where(.wp-element-button, .wp-block-button__link) {
+	transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+	text-decoration: none;
+}
+
+:where(a, button, input, select, textarea, summary):focus-visible {
+	outline: 2px solid var(--wp--preset--color--primary);
+	outline-offset: 3px;
+}
+
+.wp-block-site-title a {
+	text-decoration: none;
+}
+
+.wp-block-navigation a {
+	text-decoration: none;
+}
+
+.wp-block-navigation .wp-block-navigation-item__content:hover {
+	text-decoration: underline;
+}
+
+.wp-block-details summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+/* Cards used by several patterns. */
+.is-style-guru-card {
+	background: var(--wp--preset--color--background);
+	border: 1px solid var(--wp--preset--color--border);
+	border-radius: var(--wp--custom--radius--large);
+	padding: var(--wp--preset--spacing--40);
+}
+
+.is-style-guru-card > :first-child {
+	margin-block-start: 0;
+}
+
+/* Sticky header option. */
+.guru-sticky-header {
+	position: sticky;
+	top: 0;
+	z-index: 50;
+}
+
+.admin-bar .guru-sticky-header {
+	top: var(--wp-admin--admin-bar--height, 32px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+		scroll-behavior: auto !important;
+	}
+}
+
+/* Outline buttons follow the surrounding text colour (works on coloured sections). */
+.wp-block-button.is-style-outline > .wp-block-button__link:not(.has-border-color) {
+	border-color: currentColor;
+}
+
+/* Links inside coloured sections stay readable. */
+.has-primary-background-color a:where(:not(.wp-element-button)),
+.has-foreground-background-color a:where(:not(.wp-element-button)) {
+	color: inherit;
+}
+
+/* Full-width sections sit flush against each other (no white strips between coloured bands). */
+.wp-block-post-content > .alignfull + .alignfull,
+.wp-site-blocks > footer.wp-block-template-part,
+footer.wp-block-template-part > .alignfull + .alignfull {
+	margin-block-start: 0;
+}

@@ -1,0 +1,120 @@
+{
+	"id": "shopfront",
+	"order": 5,
+	"name": "Shop-front",
+	"description": "Showcase products, prices and offers. Pairs well with WooCommerce.",
+	"settings": {
+		"palette": "berry",
+		"colors": {
+			"background": "#fdf8fb",
+			"foreground": "#2a1426",
+			"primary": "#9d174d",
+			"accent": "#7c3aed"
+		},
+		"fonts": {
+			"pairing": "bold",
+			"size": "medium"
+		},
+		"layout": {
+			"roundness": "round",
+			"spacing": "comfortable",
+			"buttons": "pill"
+		},
+		"header": {
+			"variant": "banner",
+			"button_label": "Shop now",
+			"button_url": "/products/"
+		},
+		"footer": {
+			"variant": "cta"
+		}
+	},
+	"pages": [
+		{
+			"slug": "home",
+			"title": "Home",
+			"template": "page-landing",
+			"front": true,
+			"sections": [
+				{
+					"pattern": "guru-base/hero-gradient",
+					"replace": {
+						"Bold ideas start here": "New season, new favourites",
+						"Start today": "Shop the collection",
+						"/contact/": "/products/"
+					}
+				},
+				{
+					"pattern": "guru-base/features-columns",
+					"replace": {
+						"Why people choose us": "Why shop with us",
+						"Easy to use": "Free delivery",
+						"Fast and reliable": "Easy returns",
+						"Friendly support": "Secure checkout"
+					}
+				},
+				{
+					"pattern": "guru-base/gallery",
+					"replace": {
+						"Gallery": "Best sellers"
+					}
+				},
+				{
+					"pattern": "guru-base/testimonials",
+					"replace": {
+						"What our customers say": "Loved by our customers"
+					}
+				},
+				{
+					"pattern": "guru-base/faq"
+				}
+			]
+		},
+		{
+			"slug": "products",
+			"title": "Products",
+			"sections": [
+				{
+					"pattern": "guru-base/services-cards",
+					"replace": {
+						"What we offer": "Our products",
+						"Service one": "Product one",
+						"Service two": "Product two",
+						"Service three": "Product three"
+					}
+				},
+				{
+					"pattern": "guru-base/pricing"
+				}
+			]
+		},
+		{
+			"slug": "about",
+			"title": "About",
+			"sections": [
+				{
+					"pattern": "guru-base/about-split",
+					"replace": {
+						"Meet the team": "Shop now",
+						"/about/": "/products/"
+					}
+				}
+			]
+		},
+		{
+			"slug": "contact",
+			"title": "Contact",
+			"template": "page-landing",
+			"sections": [
+				{
+					"pattern": "guru-base/contact"
+				}
+			]
+		}
+	],
+	"menu": [
+		"products",
+		"about",
+		"contact"
+	]
+}

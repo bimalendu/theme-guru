@@ -1,0 +1,117 @@
+{
+	"id": "business",
+	"order": 1,
+	"name": "Business",
+	"description": "For services, consultants, agencies and local businesses.",
+	"settings": {
+		"palette": "ocean",
+		"colors": {
+			"background": "#ffffff",
+			"foreground": "#0f172a",
+			"primary": "#1d4ed8",
+			"accent": "#0ea5e9"
+		},
+		"fonts": {
+			"pairing": "modern",
+			"size": "medium"
+		},
+		"layout": {
+			"roundness": "soft",
+			"spacing": "comfortable",
+			"buttons": "filled"
+		},
+		"header": {
+			"variant": "classic",
+			"button_label": "Get a quote",
+			"button_url": "/contact/"
+		},
+		"footer": {
+			"variant": "columns"
+		}
+	},
+	"pages": [
+		{
+			"slug": "home",
+			"title": "Home",
+			"template": "page-landing",
+			"front": true,
+			"sections": [
+				{
+					"pattern": "guru-base/hero-split",
+					"replace": {
+						"Make a great first impression": "Helping local businesses grow",
+						"Get started": "Get a free quote"
+					}
+				},
+				{
+					"pattern": "guru-base/features-columns"
+				},
+				{
+					"pattern": "guru-base/services-cards"
+				},
+				{
+					"pattern": "guru-base/testimonials"
+				},
+				{
+					"pattern": "guru-base/cta-band"
+				}
+			]
+		},
+		{
+			"slug": "about",
+			"title": "About",
+			"sections": [
+				{
+					"pattern": "guru-base/about-split",
+					"replace": {
+						"Meet the team": "Work with us",
+						"/about/": "/contact/"
+					}
+				},
+				{
+					"pattern": "guru-base/stats"
+				},
+				{
+					"pattern": "guru-base/team"
+				}
+			]
+		},
+		{
+			"slug": "services",
+			"title": "Services",
+			"sections": [
+				{
+					"pattern": "guru-base/services-cards"
+				},
+				{
+					"pattern": "guru-base/faq"
+				},
+				{
+					"pattern": "guru-base/cta-band"
+				}
+			]
+		},
+		{
+			"slug": "news",
+			"title": "News",
+			"blog": true,
+			"sections": []
+		},
+		{
+			"slug": "contact",
+			"title": "Contact",
+			"template": "page-landing",
+			"sections": [
+				{
+					"pattern": "guru-base/contact"
+				}
+			]
+		}
+	],
+	"menu": [
+		"about",
+		"services",
+		"news",
+		"contact"
+	]
+}
